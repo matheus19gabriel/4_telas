@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Registro de Empréstimos</title>
+  <link rel="stylesheet" href="style2.css">
+</head>
+<body>
+  <h1>Registro de Empréstimos</h1>
+  <form id="formEmprestimo">
+    <label>Usuário:</label>
+    <select id="usuario" required></select>
+    <label>Livro:</label>
+    <select id="livro" required></select>
+    <label>Data de Devolução Prevista:</label>
+    <input type="date" id="devolucao" required>
+    <button type="submit">Registrar Empréstimo</button>
+  </form>
+
+  <h2>Empréstimos</h2>
+  <table>
+    <thead><tr><th>ID</th><th>Usuário</th><th>Livro</th><th>Data Prevista</th><th>Status</th></tr></thead>
+    <tbody id="listaEmprestimos"></tbody>
+  </table>
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,39 @@
+body { 
+    font-family: Arial, sans-serif;
+     padding:20px; 
+     background:#f4f6fc;
+}
+     
+    table { 
+        width:100%;
+        border-collapse:collapse;
+        margin-top:20px; 
+        background:#fff;
+        border-radius:10px;
+        overflow:hidden; 
+    }
+    th,td {
+        padding:10px;
+        border-bottom:1px solid #ddd; 
+    }
+
+    button { 
+        padding:5px 10px; 
+        margin:2px; 
+        border:none; 
+        border-radius:5px; 
+        cursor:pointer; 
+    }
+    .devolver { 
+        background:#28a745; 
+        color:#fff; 
+    }
+    .atrasar { 
+        background:#ff9800;
+        color:#fff;
+    }
+    .excluir {
+        background:#e74c3c;
+        color:#fff;
+     
+    }
